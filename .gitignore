@@ -1,0 +1,67 @@
+# Environment variables & secrets (NEVER commit or upload real .env files)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Node.js / Vite frontend
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+npm-debug.log*
+
+# Raw & processed large datasets (keep small synthetic fixtures in data/samples/)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Runtime storage (uploaded CSVs, trained model artifacts, SHAP background arrays)
+storage/*
+!storage/datasets/
+!storage/models/
+!storage/shap/
+storage/datasets/*
+storage/models/*
+storage/shap/*
+
+# Notebooks & OS / IDE files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Extra defense-in-depth exclusions (never publish keys, DB dumps, or model binaries)
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.sqlite*
+*.dump
+*.joblib
+*.keras
+*.pkl
+*.h5
