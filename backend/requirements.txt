@@ -1,0 +1,29 @@
+# Core backend production dependencies (FastAPI + Supabase PostgreSQL + Auth + Reports)
+# Target environment: Windows 11, Python 3.12.10, pip 25.0.1
+# Keep ML/DL dependencies separate in backend/requirements-ml.txt.
+# Keep testing/linting tools separate in backend/requirements-dev.txt.
+# Exact transitive lock pins will be verified with `pip install --dry-run` / `pip freeze` after approval.
+
+# Web framework & ASGI server
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+
+# Data validation & typed .env configuration
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+email-validator>=2.2.0,<3.0.0
+python-multipart>=0.0.12,<1.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Database ORM, migrations & PostgreSQL v3 driver (Supabase over TLS)
+SQLAlchemy>=2.0.36,<2.1.0
+alembic>=1.14.0,<2.0.0
+psycopg[binary]>=3.2.3,<4.0.0
+
+# Password hashing (Argon2) & JWT authentication
+# Uses pwdlib instead of unmaintained passlib to avoid bcrypt compatibility issues.
+pwdlib[argon2]>=0.2.1,<1.0.0
+PyJWT>=2.9.0,<3.0.0
+
+# On-demand PDF report generation (OD-07, OD-09)
+reportlab>=4.2.5,<6.0.0

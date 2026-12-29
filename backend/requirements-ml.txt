@@ -1,0 +1,29 @@
+# Machine Learning, Deep Learning, Data Processing & Offline Explainability
+# Kept SEPARATE from backend/requirements.txt to isolate heavy native wheels.
+# Target environment: Windows 11 (CPU), Python 3.12.10, pip 25.0.1
+#
+# Key mutual compatibility notes:
+# - TensorFlow >=2.20 natively supports Python 3.12 and NumPy 2.x on Windows (CPU).
+# - SHAP >=0.53.0 requires Python >=3.12 and NumPy >=2, uses nanobind/C++, and drops mandatory numba/llvmlite.
+# - NumPy is bounded >=2.0.0,<2.3.0 to satisfy TensorFlow, SHAP, Pandas 2.x, and Scikit-learn together.
+# - Pandas is bounded <3.0.0 to avoid Pandas 3.0 default StringDtype / Copy-on-Write breaking changes.
+# - imbalanced-learn >=0.14.0,<0.15.0 aligns with scikit-learn 1.6-1.8 (0.13.x breaks on sklearn >=1.7).
+# - Verify with `pip install --dry-run` before actual installation once approved.
+
+# Core numerical & tabular processing
+numpy>=2.0.0,<2.3.0
+pandas>=2.2.3,<3.0.0
+
+# Classical ML & imbalance handling (train split only)
+scikit-learn>=1.6.0,<1.9.0
+imbalanced-learn>=0.14.0,<0.15.0
+joblib>=1.4.2,<2.0.0
+
+# Deep Learning (CPU on native Windows; WSL2 only needed if GPU CUDA is ever required)
+tensorflow>=2.20.0,<2.23.0
+
+# Local / offline Explainable AI
+shap>=0.53.0,<0.54.0
+
+# Static plotting (EDA & optional in-memory PNG charts for ReportLab PDFs)
+matplotlib>=3.9.0,<4.0.0
