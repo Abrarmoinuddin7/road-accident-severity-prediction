@@ -1,0 +1,240 @@
+{
+  "validation_audit": {
+    "dataset_path": "data/raw/dft-road-casualty-statistics-collision-2022.csv",
+    "sha256": "B0A704F7826F53774472254CF0DD5C0D2EC3FEF006622A10A2A15F31571D4E7A",
+    "rows": 106004,
+    "columns": 44,
+    "exact_duplicates": 0,
+    "duplicate_collision_index": 0,
+    "missing_target": 0,
+    "date_min": "2022-01-01",
+    "date_max": "2022-12-31",
+    "day_of_week_mismatches_vs_date": 0,
+    "time_parse_errors": 0,
+    "target_counts_raw": {
+      "1": 1602,
+      "2": 23333,
+      "3": 81069
+    },
+    "validation_passed": true
+  },
+  "target_distribution": {
+    "Fatal": {
+      "count": 1602,
+      "pct": 1.51
+    },
+    "Serious": {
+      "count": 23333,
+      "pct": 22.01
+    },
+    "Slight": {
+      "count": 81069,
+      "pct": 76.48
+    }
+  },
+  "imbalance_ratio_slight_to_fatal": 50.6,
+  "raw_missing_columns_count": 4,
+  "raw_missing_columns": {
+    "location_easting_osgr": 22,
+    "location_northing_osgr": 22,
+    "longitude": 22,
+    "latitude": 22
+  },
+  "core_feature_unknown_rates": {
+    "month": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "is_weekend": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "day_of_week": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "hour": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "weather_conditions": {
+      "count": 2955,
+      "pct": 2.788
+    },
+    "road_surface_conditions": {
+      "count": 1762,
+      "pct": 1.662
+    },
+    "road_type": {
+      "count": 2755,
+      "pct": 2.599
+    },
+    "junction_detail_historic": {
+      "count": 1817,
+      "pct": 1.714
+    },
+    "junction_control": {
+      "count": 2361,
+      "pct": 2.227
+    },
+    "light_conditions": {
+      "count": 1711,
+      "pct": 1.614
+    },
+    "speed_limit": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "urban_or_rural_area": {
+      "count": 22,
+      "pct": 0.021
+    }
+  },
+  "junction_control_not_at_junction_na_count": 44278,
+  "numeric_summary": {
+    "month": {
+      "min": 1.0,
+      "max": 12.0,
+      "mean": 6.571,
+      "median": 7.0,
+      "std": 3.424,
+      "spearman_with_severity_idx": -0.0026
+    },
+    "is_weekend": {
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.255,
+      "median": 0.0,
+      "std": 0.436,
+      "spearman_with_severity_idx": -0.0373
+    },
+    "hour": {
+      "min": 0.0,
+      "max": 23.0,
+      "mean": 13.715,
+      "median": 14.0,
+      "std": 5.197,
+      "spearman_with_severity_idx": -0.0023
+    },
+    "speed_limit": {
+      "min": 20.0,
+      "max": 70.0,
+      "mean": 35.968,
+      "median": 30.0,
+      "std": 14.211,
+      "spearman_with_severity_idx": -0.0937
+    }
+  },
+  "categorical_top_values": {
+    "day_of_week": {
+      "6": 17911,
+      "5": 16273,
+      "4": 15737,
+      "3": 15018,
+      "7": 15009,
+      "2": 14055,
+      "1": 12001
+    },
+    "weather_conditions": {
+      "1": 86939,
+      "2": 10011,
+      "8": 3295,
+      "Unknown": 2955,
+      "4": 970,
+      "5": 909,
+      "7": 552,
+      "3": 312,
+      "6": 61
+    },
+    "road_surface_conditions": {
+      "1": 78784,
+      "2": 23369,
+      "Unknown": 1762,
+      "4": 1723,
+      "3": 235,
+      "5": 131
+    },
+    "road_type": {
+      "6": 76558,
+      "3": 16127,
+      "1": 6285,
+      "Unknown": 2755,
+      "2": 2392,
+      "7": 1887
+    },
+    "junction_detail_historic": {
+      "0": 44280,
+      "3": 29657,
+      "6": 9743,
+      "1": 8121,
+      "9": 5743,
+      "8": 2275,
+      "Unknown": 1817,
+      "7": 1630,
+      "2": 1562,
+      "5": 1176
+    },
+    "junction_control": {
+      "4": 46338,
+      "Not_At_Junction_NA": 44278,
+      "2": 11873,
+      "Unknown": 2361,
+      "3": 760,
+      "1": 394
+    },
+    "light_conditions": {
+      "1": 75961,
+      "4": 22009,
+      "6": 5555,
+      "Unknown": 1711,
+      "5": 768
+    },
+    "urban_or_rural_area": {
+      "1": 71763,
+      "2": 34219,
+      "Unknown": 22
+    }
+  },
+  "cramers_v_categorical": {
+    "day_of_week": 0.0303,
+    "weather_conditions": 0.0396,
+    "road_surface_conditions": 0.0321,
+    "road_type": 0.0624,
+    "junction_detail_historic": 0.076,
+    "junction_control": 0.0683,
+    "light_conditions": 0.0658,
+    "urban_or_rural_area": 0.078
+  },
+  "fatal_serious_pct_by_speed_mph": {
+    "20": {
+      "Fatal": 0.41,
+      "Serious": 18.13
+    },
+    "30": {
+      "Fatal": 0.9,
+      "Serious": 20.97
+    },
+    "40": {
+      "Fatal": 1.72,
+      "Serious": 23.32
+    },
+    "50": {
+      "Fatal": 3.43,
+      "Serious": 25.89
+    },
+    "60": {
+      "Fatal": 3.91,
+      "Serious": 30.2
+    },
+    "70": {
+      "Fatal": 3.57,
+      "Serious": 20.47
+    }
+  },
+  "charts": [
+    "ml/reports/eda_target_distribution.png",
+    "ml/reports/eda_severity_by_speed_and_area.png",
+    "ml/reports/eda_severity_by_hour_and_light.png",
+    "ml/reports/eda_missingness_and_association.png"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "version": "v1",
+  "random_seed": 42,
+  "dataset_path": "data/raw/dft-road-casualty-statistics-collision-2022.csv",
+  "expected_sha256": "B0A704F7826F53774472254CF0DD5C0D2EC3FEF006622A10A2A15F31571D4E7A",
+  "expected_rows": 106004,
+  "expected_columns": 44,
+  "target_column": "collision_severity",
+  "expected_target_counts": {
+    "1": 1602,
+    "2": 23333,
+    "3": 81069
+  },
+  "class_index_to_label": {
+    "0": "Fatal",
+    "1": "Serious",
+    "2": "Slight"
+  },
+  "raw_target_to_index": {
+    "1": 0,
+    "2": 1,
+    "3": 2
+  },
+  "core_features": [
+    "month",
+    "is_weekend",
+    "day_of_week",
+    "hour",
+    "weather_conditions",
+    "road_surface_conditions",
+    "road_type",
+    "junction_detail_historic",
+    "junction_control",
+    "light_conditions",
+    "speed_limit",
+    "urban_or_rural_area"
+  ],
+  "numeric_features": [
+    "month",
+    "is_weekend",
+    "hour",
+    "speed_limit"
+  ],
+  "categorical_features": [
+    "day_of_week",
+    "weather_conditions",
+    "road_surface_conditions",
+    "road_type",
+    "junction_detail_historic",
+    "junction_control",
+    "light_conditions",
+    "urban_or_rural_area"
+  ],
+  "excluded_leakage_columns": [
+    "collision_severity",
+    "number_of_casualties",
+    "enhanced_severity_collision",
+    "collision_injury_based",
+    "collision_adjusted_severity_serious",
+    "collision_adjusted_severity_slight",
+    "did_police_officer_attend_scene_of_accident",
+    "number_of_vehicles",
+    "collision_index",
+    "collision_ref_no",
+    "collision_year",
+    "police_force",
+    "local_authority_district",
+    "local_authority_ons_district",
+    "local_authority_highway",
+    "local_authority_highway_current",
+    "lsoa_of_accident_location",
+    "first_road_number",
+    "second_road_number",
+    "trunk_road_flag",
+    "latitude",
+    "longitude",
+    "location_easting_osgr",
+    "location_northing_osgr"
+  ],
+  "split_ratios": {
+    "train": 0.70,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "artifacts_dir": "storage/models/v1",
+  "shap_dir": "storage/shap",
+  "reports_dir": "ml/reports",
+  "geographic_limitation": "Trained on Great Britain (UK DfT STATS19 2022) police-reported personal-injury collisions only. NOT validated for India or Hyderabad."
+}

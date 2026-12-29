@@ -1,0 +1,229 @@
+{
+  "selected_model": "Random Forest",
+  "selected_family": "sklearn",
+  "explainer_type": "TreeExplainer",
+  "background_rows": 100,
+  "explained_test_sample_rows": 300,
+  "top_features": [
+    {
+      "feature": "num__speed_limit",
+      "mean_abs_shap": 0.03215,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.04812,
+        "Serious": 0.01461,
+        "Slight": 0.03372
+      }
+    },
+    {
+      "feature": "cat__urban_or_rural_area_1",
+      "mean_abs_shap": 0.01973,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.0295,
+        "Serious": 0.00713,
+        "Slight": 0.02256
+      }
+    },
+    {
+      "feature": "cat__urban_or_rural_area_2",
+      "mean_abs_shap": 0.01932,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.02884,
+        "Serious": 0.00713,
+        "Slight": 0.02199
+      }
+    },
+    {
+      "feature": "num__hour",
+      "mean_abs_shap": 0.01719,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.02568,
+        "Serious": 0.01057,
+        "Slight": 0.01531
+      }
+    },
+    {
+      "feature": "cat__junction_control_Not_At_Junction_NA",
+      "mean_abs_shap": 0.01427,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.02115,
+        "Serious": 0.00489,
+        "Slight": 0.01676
+      }
+    },
+    {
+      "feature": "cat__junction_detail_historic_0",
+      "mean_abs_shap": 0.01373,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.02043,
+        "Serious": 0.00464,
+        "Slight": 0.01612
+      }
+    },
+    {
+      "feature": "cat__road_type_6",
+      "mean_abs_shap": 0.01149,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.01034,
+        "Serious": 0.00705,
+        "Slight": 0.01709
+      }
+    },
+    {
+      "feature": "cat__light_conditions_1",
+      "mean_abs_shap": 0.00973,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.01425,
+        "Serious": 0.00389,
+        "Slight": 0.01103
+      }
+    },
+    {
+      "feature": "num__month",
+      "mean_abs_shap": 0.00784,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.0114,
+        "Serious": 0.00589,
+        "Slight": 0.00623
+      }
+    },
+    {
+      "feature": "cat__light_conditions_6",
+      "mean_abs_shap": 0.00586,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.00862,
+        "Serious": 0.00246,
+        "Slight": 0.00649
+      }
+    },
+    {
+      "feature": "cat__light_conditions_4",
+      "mean_abs_shap": 0.00543,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.00777,
+        "Serious": 0.00161,
+        "Slight": 0.00692
+      }
+    },
+    {
+      "feature": "num__is_weekend",
+      "mean_abs_shap": 0.00492,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.00681,
+        "Serious": 0.00196,
+        "Slight": 0.00599
+      }
+    },
+    {
+      "feature": "cat__weather_conditions_1",
+      "mean_abs_shap": 0.00444,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.0062,
+        "Serious": 0.00161,
+        "Slight": 0.0055
+      }
+    },
+    {
+      "feature": "cat__road_type_1",
+      "mean_abs_shap": 0.00413,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.00547,
+        "Serious": 0.00117,
+        "Slight": 0.00576
+      }
+    },
+    {
+      "feature": "cat__junction_detail_historic_1",
+      "mean_abs_shap": 0.00406,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.00417,
+        "Serious": 0.00195,
+        "Slight": 0.00607
+      }
+    },
+    {
+      "feature": "cat__road_type_3",
+      "mean_abs_shap": 0.00368,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.00489,
+        "Serious": 0.00375,
+        "Slight": 0.00242
+      }
+    },
+    {
+      "feature": "cat__junction_control_4",
+      "mean_abs_shap": 0.00367,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.00486,
+        "Serious": 0.00325,
+        "Slight": 0.00289
+      }
+    },
+    {
+      "feature": "cat__road_surface_conditions_2",
+      "mean_abs_shap": 0.00328,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.00455,
+        "Serious": 0.00171,
+        "Slight": 0.0036
+      }
+    },
+    {
+      "feature": "cat__weather_conditions_Unknown",
+      "mean_abs_shap": 0.003,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.00337,
+        "Serious": 0.00119,
+        "Slight": 0.00444
+      }
+    },
+    {
+      "feature": "cat__day_of_week_4",
+      "mean_abs_shap": 0.00285,
+      "mean_abs_shap_by_class": {
+        "Fatal": 0.00412,
+        "Serious": 0.00148,
+        "Slight": 0.00297
+      }
+    }
+  ],
+  "sample_local_explanation_fatal_class": [
+    {
+      "feature": "num__speed_limit",
+      "shap_value": -0.06631
+    },
+    {
+      "feature": "cat__junction_control_Not_At_Junction_NA",
+      "shap_value": -0.02012
+    },
+    {
+      "feature": "cat__urban_or_rural_area_1",
+      "shap_value": -0.01881
+    },
+    {
+      "feature": "cat__junction_detail_historic_0",
+      "shap_value": -0.01878
+    },
+    {
+      "feature": "cat__urban_or_rural_area_2",
+      "shap_value": -0.01785
+    },
+    {
+      "feature": "num__hour",
+      "shap_value": -0.01705
+    },
+    {
+      "feature": "cat__junction_control_2",
+      "shap_value": -0.00845
+    },
+    {
+      "feature": "cat__day_of_week_5",
+      "shap_value": -0.00841
+    }
+  ],
+  "charts": [
+    "ml/reports/shap_global_importance.png",
+    "ml/reports/shap_summary_fatal.png",
+    "ml/reports/shap_summary_serious.png"
+  ],
+  "limitation": "SHAP values explain how input features influenced the trained UK STATS19 model's mathematical output on a stratified sample \u2014 they indicate correlation within the model, NOT real-world crash causation."
+}
